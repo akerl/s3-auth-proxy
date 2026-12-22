@@ -1,8 +1,11 @@
+// s3-auth-proxy handles generating signed S3 links based on Github perms
 package main
 
 import (
 	"context"
+	"errors"
 	"fmt"
+	"net/http"
 	"strings"
 	"time"
 
@@ -11,18 +14,18 @@ import (
 	"github.com/akerl/go-lambda/apigw/events"
 	"github.com/akerl/go-lambda/mux"
 	"github.com/akerl/go-lambda/s3"
-	s3Api "github.com/aws/aws-sdk-go-v2/service/s3"
+	s3api "github.com/aws/aws-sdk-go-v2/service/s3"
 )
 
 var sm *session.Manager
 
-func parseS3Params(req events.Request) (string, string, error) {
+func parseS3Params(req events.Request) (bucket string, path string, err error) {
 	params := events.Params{Request: &req}
-	bucket := params.Lookup("bucket")
-	path := params.Lookup("path")
+	bucket = params.Lookup("bucket")
+	path = params.Lookup("path")
 
 	if bucket == "" || path == "" {
-		return "", "", fmt.Errorf("settings not provided")
+		return "", "", errors.New("settings not provided")
 	}
 	fmt.Printf("Parsed bucket and path: %s/%s\n", bucket, path)
 	return bucket, path, nil
@@ -42,7 +45,8 @@ func fullACLCheck(aclName string, sess session.Session) bool {
 	return allowed
 }
 
-func aclCheck(aclName string, sess session.Session) (bool, bool) {
+//revive:disable-next-line:cognitive-complexity
+func aclCheck(aclName string, sess session.Session) (allowed bool, found bool) {
 	fmt.Printf("Checking ACLs: %s\n", aclName)
 	acl, ok := config.ACLs[aclName]
 	if !ok {
@@ -93,18 +97,18 @@ func loadFile(req events.Request) (events.Response, error) {
 		return events.Fail("Failed to load S3 connection")
 	}
 
-	pc := s3Api.NewPresignClient(client)
+	pc := s3api.NewPresignClient(client)
 
-	objReq, err := pc.PresignGetObject(context.TODO(), &s3Api.GetObjectInput{
+	objReq, err := pc.PresignGetObject(context.TODO(), &s3api.GetObjectInput{
 		Bucket: &bucket,
 		Key:    &path,
-	}, func(opts *s3Api.PresignOptions) {
+	}, func(opts *s3api.PresignOptions) {
 		opts.Expires = time.Duration(1 * time.Minute)
 	})
 	if err != nil {
 		return events.Fail("Failed to load signed url")
 	}
-	return events.Redirect(objReq.URL, 303)
+	return events.Redirect(objReq.URL, http.StatusSeeOther)
 }
 
 func main() {
