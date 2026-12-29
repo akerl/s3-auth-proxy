@@ -1,7 +1,7 @@
 github.com/akerl/github-auth-lambda v0.3.0 h1:qKUgG9mU344oiQ4YoOgSR5A40hS4XlgqGYGDPGkJpis=
 github.com/akerl/github-auth-lambda v0.3.0/go.mod h1:hzJ5fWPsuvv5oATIGW2vMhDavprQ+2AE/izMlJY/qGk=
-github.com/akerl/go-lambda v0.6.0 h1:5SlD9WVZsyhPPdT0iOrRw84I9HPg1dz6wF1q1krcosc=
-github.com/akerl/go-lambda v0.6.0/go.mod h1:tNOGTmC3cJPj6sIoVh47eTX6ca6RXZpUPFzJKtDbBrA=
+github.com/akerl/go-lambda v0.7.0 h1:0QVkk0Oc2HhqseRVSg0iE/1tC/ygv5o1Pd05wEcdXjo=
+github.com/akerl/go-lambda v0.7.0/go.mod h1:tNOGTmC3cJPj6sIoVh47eTX6ca6RXZpUPFzJKtDbBrA=
 github.com/aws/aws-lambda-go v1.41.0 h1:l/5fyVb6Ud9uYd411xdHZzSf2n86TakxzpvIoz7l+3Y=
 github.com/aws/aws-lambda-go v1.41.0/go.mod h1:jwFe2KmMsHmffA1X2R09hH6lFzJQxzI8qK17ewzbQMM=
 github.com/aws/aws-sdk-go-v2 v1.18.0/go.mod h1:uzbQtefpm44goOPmdKyAlXSNcwlRgF3ePWVW6EtJvvw=
