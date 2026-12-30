@@ -1,5 +1,5 @@
-github.com/akerl/github-auth-lambda v0.3.0 h1:qKUgG9mU344oiQ4YoOgSR5A40hS4XlgqGYGDPGkJpis=
-github.com/akerl/github-auth-lambda v0.3.0/go.mod h1:hzJ5fWPsuvv5oATIGW2vMhDavprQ+2AE/izMlJY/qGk=
+github.com/akerl/github-auth-lambda v0.3.2 h1:cBCeFEAHYHLvsSpJ7NJpMY73tES1cCxpdbZL62FtuaQ=
+github.com/akerl/github-auth-lambda v0.3.2/go.mod h1:hzJ5fWPsuvv5oATIGW2vMhDavprQ+2AE/izMlJY/qGk=
 github.com/akerl/go-lambda v0.7.2 h1:viQnhAUjPsoqR7vGsrW2KkRdFeJhXQbJdGeLk83vrVk=
 github.com/akerl/go-lambda v0.7.2/go.mod h1:7O7RuPPQAGciupT9fKWWwQxB/zMeiHheufO89jYo/mY=
 github.com/aws/aws-lambda-go v1.55.1 h1:We2cCp4BwqqH/JW+bEEo1FhgG71rslvjfi4y7KmlrR0=

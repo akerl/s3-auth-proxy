@@ -3,7 +3,7 @@ module github.com/akerl/s3-auth-proxy
 go 1.26.5
 
 require (
-	github.com/akerl/github-auth-lambda v0.3.0
+	github.com/akerl/github-auth-lambda v0.3.2
 	github.com/akerl/go-lambda v0.7.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3
 )
