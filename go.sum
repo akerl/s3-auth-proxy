@@ -1,5 +1,5 @@
-github.com/akerl/github-auth-lambda v0.3.2 h1:cBCeFEAHYHLvsSpJ7NJpMY73tES1cCxpdbZL62FtuaQ=
-github.com/akerl/github-auth-lambda v0.3.2/go.mod h1:hzJ5fWPsuvv5oATIGW2vMhDavprQ+2AE/izMlJY/qGk=
+github.com/akerl/github-auth-lambda v0.3.5 h1:6ls8lEgFy0iRhy5utb/ULUdTKinUUy5K/P2qeOVbsKE=
+github.com/akerl/github-auth-lambda v0.3.5/go.mod h1:aCdpSWu1zH8eucOOWGMUKQ6hMECElzSweRJphvq7ve8=
 github.com/akerl/go-lambda v0.7.2 h1:viQnhAUjPsoqR7vGsrW2KkRdFeJhXQbJdGeLk83vrVk=
 github.com/akerl/go-lambda v0.7.2/go.mod h1:7O7RuPPQAGciupT9fKWWwQxB/zMeiHheufO89jYo/mY=
 github.com/aws/aws-lambda-go v1.55.1 h1:We2cCp4BwqqH/JW+bEEo1FhgG71rslvjfi4y7KmlrR0=
@@ -44,8 +44,10 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/ghodss/yaml v1.0.0 h1:wQHKEahhL6wmXdzwWG11gIVCkOv05bNOh+Rxn0yngAk=
 github.com/ghodss/yaml v1.0.0/go.mod h1:4dBDuWmgqj2HViK6kFavaiC9ZROes6MMH2rRYeMEF04=
-github.com/gorilla/securecookie v1.1.1 h1:miw7JPhV+b/lAHSXz4qd/nN9jRiAFV5FwjeKyCS8BvQ=
-github.com/gorilla/securecookie v1.1.1/go.mod h1:ra0sb63/xPlUeL+yeDciTfxMRAA+MP+HVt/4epWDjd4=
+github.com/google/gofuzz v1.2.0 h1:xRy4A+RhZaiKjJ1bPfwQ8sedCA+YS2YcCHW6ec7JMi0=
+github.com/google/gofuzz v1.2.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
+github.com/gorilla/securecookie v1.1.2 h1:YCIWL56dvtr73r6715mJs5ZvhtnY73hBvEF8kXD8ePA=
+github.com/gorilla/securecookie v1.1.2/go.mod h1:NfCASbcHqRSY+3a8tlWJwsQap2VX5pwzwo4h3eOamfo=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/stretchr/testify v1.7.2 h1:4jaiDzPyXQvSd7D0EjG45355tLlV3VOECpq10pLC+8s=
