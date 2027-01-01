@@ -3,7 +3,7 @@ module github.com/akerl/s3-auth-proxy
 go 1.26.5
 
 require (
-	github.com/akerl/github-auth-lambda v0.3.5
+	github.com/akerl/github-auth-lambda v0.3.7
 	github.com/akerl/go-lambda v0.7.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3
 )
@@ -29,5 +29,6 @@ require (
 	github.com/aws/smithy-go v1.32.0 // indirect
 	github.com/ghodss/yaml v1.0.0 // indirect
 	github.com/gorilla/securecookie v1.1.2 // indirect
+	github.com/stretchr/testify v1.11.1 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
